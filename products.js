@@ -304,13 +304,13 @@ window.PRODUCTS = [
     title: 'Ebook: Kamu Nggak Malas Baca, Otakmu Cuma Lagi Kelelahan',
     subtitle: 'Cara Sederhana untuk Mulai Menikmati Membaca dan Membangun Kebiasaan Tanpa Paksaan',
     category: 'Ebook',
-    categoryLabel: 'Ebook',
+    categoryLabel: 'Ebook Gratis',
     tags: ['Pengembangan Diri', 'Kebiasaan', 'Literasi', 'Psikologi'],
     price: 0,
     normalPrice: 0,
     status: 'Ebook Digital Gratis',
     featured: true,
-    galeri: ['images/sampulbaca.png'],
+    galeri: ['images/katalogbaca.png'],
     icon: 'fa-solid fa-book-open-reader',
     iconBg: 'bg-emerald-100 text-emerald-600',
     badgeBg: 'bg-emerald-50 text-emerald-700 border-emerald-200',
@@ -394,6 +394,45 @@ window.PRODUCTS = [
 },
 
 {
+  id: 'ebook-ke-mana-perginya-gajiku',
+  title: 'Ebook: Ke Mana Perginya Gajiku?',
+  subtitle: 'Memahami Kebocoran Pengeluaran dan Belajar Mengatur Uang Bulanan',
+  category: 'Ebook',
+  categoryLabel: 'Ebook',
+  tags: [
+    'Keuangan Pribadi',
+    'Mengatur Gaji',
+    'Manajemen Keuangan',
+    'Mengatur Pengeluaran',
+    'Menabung',
+    'Dana Darurat'
+  ],
+  price: 29000,
+  normalPrice: 129000,
+  status: 'Ebook Digital Berbayar',
+  featured: true,
+  galeri: ['images/kataloggajiku.png'],
+  icon: 'fa-solid fa-book-open-reader',
+  iconBg: 'bg-emerald-100 text-emerald-600',
+  badgeBg: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+
+  shortDesc: 'Gaji baru masuk, tetapi rasanya sudah habis? Pengeluaran kecil, tagihan, kebutuhan sehari-hari, dan kebiasaan belanja tanpa disadari bisa membuat uang cepat habis. Ebook ini membantumu mengenali kebocoran keuangan, membedakan kebutuhan dan keinginan, serta belajar mengatur penghasilan dengan lebih terencana tanpa harus menunggu kaya.',
+
+  longDesc: 'Pernah merasa gaji baru saja masuk, tetapi sebagian besar sudah habis untuk berbagai kebutuhan? Kita sering bertanya-tanya ke mana perginya uang setiap bulan, padahal pengeluaran kecil yang dilakukan berulang kali, kebiasaan membeli sesuatu tanpa perencanaan, hingga tagihan rutin dapat memengaruhi kondisi keuangan. Ebook Ke Mana Perginya Gajiku? hadir sebagai panduan sederhana untuk memahami dan memperbaiki kebiasaan mengelola uang. Dengan bahasa yang ringan dan contoh yang dekat dengan kehidupan sehari-hari, kamu akan diajak mengenali kondisi keuangan sendiri, menemukan kebocoran pengeluaran, membedakan kebutuhan dan keinginan, menyusun anggaran sesuai kemampuan, membangun tabungan dan dana darurat secara bertahap, serta mengubah kebiasaan agar lebih bijak menggunakan penghasilan. Pembahasan juga dilengkapi contoh pembagian anggaran, cara menghadapi penghasilan terbatas atau tidak menentu, pentingnya komunikasi keuangan bersama keluarga, serta langkah praktis untuk mulai mengatur keuangan dari gaji bulan ini. Tidak hanya berisi penjelasan, ebook ini juga dilengkapi empat lembar kerja praktis: Catatan Pengeluaran Harian, Rencana Pembagian Penghasilan Bulanan, Evaluasi Kebocoran Keuangan, dan Tantangan 30 Hari Mengatur Keuangan. Cocok bagi siapa saja yang ingin mulai memahami ke mana uangnya digunakan dan membangun kebiasaan keuangan yang lebih terencana, sesuai kondisi dan kemampuan masing-masing.',
+
+  features: [
+    'Mengenali kebocoran keuangan dari pengeluaran kecil dan kebiasaan sehari-hari',
+    'Belajar membedakan kebutuhan dan keinginan sebelum menggunakan uang',
+    'Panduan menyusun anggaran bulanan sesuai penghasilan dan kondisi keuangan',
+    'Memahami cara membangun tabungan dan dana darurat secara bertahap',
+    'Strategi mengubah kebiasaan belanja dan menjaga konsistensi mengatur keuangan',
+    'Contoh pembagian anggaran dengan simulasi penghasilan yang berbeda',
+    'Empat worksheet praktis untuk mencatat, merencanakan, dan mengevaluasi keuangan',
+    'Tantangan 30 hari untuk mulai membangun kebiasaan mengatur keuangan'
+  ]
+},
+   
+{
   id: 'ebook-seni-berkata-enggak',
   title: 'Ebook: Seni Berkata "Enggak" Tanpa Bikin Canggung',
   subtitle: 'Panduan Anti-Ribet untuk Si Paling Enggak Enakan dan Pecinta People Pleaser',
@@ -402,7 +441,7 @@ window.PRODUCTS = [
   tags: ['Pengembangan Diri', 'Kesehatan Mental', 'Batas Diri', 'Komunikasi'],
   price: 29000,
   normalPrice: 99000,
-  status: 'Ebook Digital Gratis',
+  status: 'Ebook Digital',
   featured: true,
   galeri: ['images/katalogenggakenakan.png'],
   icon: 'fa-solid fa-book-open-reader',
@@ -422,6 +461,43 @@ window.PRODUCTS = [
   ]
 },
 
+{
+  id: 'ebook-anak-tumbuh-bersama-layar',
+  title: 'Ebook: Anak Tumbuh Bersama Layar',
+  subtitle: 'Panduan Orang Tua Mendampingi Anak Menggunakan Gawai dengan Sehat, Bijak, dan Seimbang',
+  category: 'Ebook',
+  categoryLabel: 'Ebook',
+  tags: [
+    'Parenting',
+    'Pengasuhan Anak',
+    'Literasi Digital',
+    'Keluarga',
+    'Perkembangan Anak'
+  ],
+  price: 19000,
+  normalPrice: 79000,
+  status: 'Ebook Digital',
+  featured: true,
+  galeri: ['images/kataloganaklayar.png'],
+  icon: 'fa-solid fa-book-open-reader',
+  iconBg: 'bg-emerald-100 text-emerald-600',
+  badgeBg: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+
+  shortDesc: 'Anak semakin dekat dengan HP, tablet, dan berbagai layar digital. Bagaimana orang tua mendampinginya? Ebook ini membantu Anda memahami kebiasaan anak menggunakan gawai, menetapkan batasan yang sehat, menghadapi konflik saat waktu layar berakhir, serta menghadirkan kembali aktivitas menyenangkan di luar layar. Panduan praktis untuk membangun kebiasaan digital keluarga yang lebih sehat, bijak, dan seimbang tanpa harus memusuhi teknologi.',
+
+  longDesc: 'Gawai sudah menjadi bagian dari kehidupan keluarga. Anak menggunakannya untuk menonton video, bermain gim, belajar, dan mencari hiburan. Namun, ketika layar mulai menjadi pilihan utama, orang tua sering menghadapi berbagai tantangan: anak terus meminta HP, marah ketika waktu bermain selesai, sulit makan tanpa menonton, atau lebih memilih layar daripada bermain bersama. Ebook Anak Tumbuh Bersama Layar hadir untuk menemani orang tua memahami situasi tersebut tanpa menghakimi anak maupun menyalahkan diri sendiri. Disusun dengan bahasa sederhana dan pendekatan praktis, ebook ini membahas mengapa anak tertarik pada layar, bagaimana mengenali perilaku dan kebutuhannya, serta mengapa perubahan kebiasaan perlu dimulai dari lingkungan keluarga. Anda akan diajak melihat kembali penggunaan gawai oleh orang tua, menyusun aturan yang realistis, menghadapi tangisan dan penolakan dengan lebih tenang, serta menghadirkan berbagai aktivitas menarik di luar layar. Pembahasan dilanjutkan dengan cara membangun kebiasaan digital keluarga, mendampingi anak mengakses internet sesuai usia, dan mengevaluasi perubahan secara bertahap. Dilengkapi bagian Coba Ini, Cerita dari Lapangan, Inti Bab Ini, serta lampiran praktis berupa kesepakatan penggunaan gawai keluarga, contoh jadwal aktivitas tanpa layar, ide permainan sederhana, kalender waktu kebersamaan, lembar evaluasi, dan panduan ringkas untuk guru. Ebook ini cocok bagi orang tua dan pengasuh yang ingin mendampingi anak tumbuh di era digital dengan lebih sadar, hangat, dan seimbang.',
+
+  features: [
+    'Panduan memahami alasan anak tertarik pada layar dan mengenali perilakunya tanpa memberi label negatif',
+    'Cara mengevaluasi kebiasaan penggunaan HP oleh orang tua dan membangun contoh yang baik',
+    'Panduan menyusun aturan penggunaan gawai yang realistis dan sesuai kebutuhan keluarga',
+    'Langkah menghadapi tangisan, penolakan, dan konflik ketika waktu bermain layar berakhir',
+    'Ide permainan, kegiatan keluarga, membaca buku, dan aktivitas sederhana di luar layar',
+    'Panduan membangun kebiasaan digital keluarga dan mendampingi anak mengakses internet sesuai usia',
+    'Lampiran praktis berupa kesepakatan keluarga, jadwal aktivitas, kalender kebersamaan, dan lembar evaluasi'
+  ]
+},
+   
    {
   id: 'ebook-mahalnya-sekadar-duduk',
   title: 'Ebook: Mahalnya Sekadar Duduk',
