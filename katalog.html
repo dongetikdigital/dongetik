@@ -210,6 +210,154 @@
         body.dark h1, body.dark h2, body.dark h3 { color: #f1f5f9; }
 
         body.dark .bg-slate-100.rounded-lg { background: #334155 !important; }
+
+        /* Ringkasan keranjang dark mode */
+        body.dark #cartSummary .text-slate-500 { color: #94a3b8 !important; }
+        body.dark #cartSummary .text-slate-700 { color: #e2e8f0 !important; }
+        body.dark #cartSummary .text-emerald-600 { color: #34d399 !important; }
+
+        /* ============================================================
+           BANNER OBRAL EBOOK — EMERALD PREMIUM
+           ============================================================ */
+        #ebookBanner {
+            animation: bannerFadeUp 0.45s ease-out both;
+        }
+        @keyframes bannerFadeUp {
+            from { opacity: 0; transform: translateY(14px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .ebook-banner-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(255,255,255,0.20), transparent 45%),
+                radial-gradient(circle at 85% 90%, rgba(255,255,255,0.12), transparent 40%),
+                linear-gradient(135deg, #047857 0%, #059669 30%, #10b981 65%, #14b8a6 100%);
+            box-shadow: 0 16px 40px -12px rgba(5, 150, 105, 0.55);
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.18);
+        }
+        .ebook-banner-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.07) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.07) 1px, transparent 1px);
+            background-size: 28px 28px;
+            mask-image: radial-gradient(circle at 70% 30%, #000 0%, transparent 75%);
+            -webkit-mask-image: radial-gradient(circle at 70% 30%, #000 0%, transparent 75%);
+            pointer-events: none;
+        }
+
+        /* Blob dekoratif */
+        .ebook-blob {
+            position: absolute;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.16);
+            filter: blur(3px);
+            pointer-events: none;
+        }
+        .ebook-blob.b1 { width: 200px; height: 200px; top: -80px; right: -60px; }
+        .ebook-blob.b2 { width: 140px; height: 140px; bottom: -70px; left: -50px; background: rgba(255,255,255,0.10); }
+        .ebook-blob.b3 { width: 90px; height: 90px; top: 40%; left: 45%; background: rgba(255,255,255,0.07); }
+
+        /* Buku-buku melayang */
+        .ebook-float-icon {
+            position: absolute;
+            color: rgba(255,255,255,0.18);
+            pointer-events: none;
+            animation: floatY 6s ease-in-out infinite;
+            text-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .ebook-float-icon.i1 { top: 16%; right: 8%;  font-size: 3.5rem; animation-delay: 0s; }
+        .ebook-float-icon.i2 { top: 55%; right: 22%; font-size: 2.2rem; animation-delay: 1.2s; }
+        .ebook-float-icon.i3 { bottom: 14%; right: 5%; font-size: 2.6rem; animation-delay: 2.1s; }
+        @keyframes floatY {
+            0%, 100% { transform: translateY(0) rotate(-4deg); }
+            50%      { transform: translateY(-12px) rotate(4deg); }
+        }
+
+        /* Badge promo berdenyut */
+        .ebook-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255,255,255,0.22);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255,255,255,0.35);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 5px 12px;
+            border-radius: 999px;
+            animation: badgePulse 2.4s ease-in-out infinite;
+        }
+        @keyframes badgePulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0.35); }
+            50%      { box-shadow: 0 0 0 8px rgba(255,255,255,0); }
+        }
+
+        /* Harga shimmer */
+        .ebook-price-shimmer {
+            background: linear-gradient(100deg, #fef9c3 20%, #ffffff 40%, #fef9c3 60%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: shimmerMove 3s linear infinite;
+            font-weight: 900;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        @keyframes shimmerMove {
+            to { background-position: 200% center; }
+        }
+
+        /* Kartu diskon */
+        .ebook-deal-card {
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.28);
+            backdrop-filter: blur(4px);
+            border-radius: 12px;
+            padding: 10px 10px;
+            transition: background 0.2s, transform 0.15s, border-color 0.2s;
+        }
+        .ebook-deal-card:hover {
+            background: rgba(255,255,255,0.24);
+            border-color: rgba(255,255,255,0.45);
+            transform: translateY(-2px);
+        }
+        .ebook-deal-card .deal-pct {
+            font-weight: 900;
+            font-size: 13px;
+            line-height: 1.2;
+            color: #fef08a;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.2);
+        }
+        .ebook-deal-card .deal-label {
+            font-size: 10px;
+            font-weight: 700;
+            color: rgba(255,255,255,0.92);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+        .ebook-deal-card.is-highlight {
+            background: rgba(254, 240, 138, 0.18);
+            border-color: rgba(254, 240, 138, 0.5);
+        }
+
+        body.dark .ebook-banner-card {
+            box-shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Responsif: sembunyikan ikon melayang di layar kecil */
+        @media (max-width: 640px) {
+            .ebook-float-icon { display: none; }
+        }
     </style>
 </head>
 <body class="text-slate-700 antialiased flex flex-col min-h-screen">
@@ -279,6 +427,72 @@
             </div>
             <div class="text-xs text-slate-500 font-medium bg-slate-100 px-3 py-1.5 rounded-lg whitespace-nowrap">
                 <span id="productCount" class="font-bold text-slate-800">0</span> Produk
+            </div>
+        </div>
+
+        <!-- BANNER OBRAL EBOOK (hanya muncul saat kategori Ebook aktif) -->
+        <div id="ebookBanner" class="hidden mb-6">
+            <div class="ebook-banner-card p-5 sm:p-8">
+
+                <!-- Dekorasi -->
+                <span class="ebook-blob b1"></span>
+                <span class="ebook-blob b2"></span>
+                <span class="ebook-blob b3"></span>
+                <i class="ebook-float-icon i1 fa-solid fa-book"></i>
+                <i class="ebook-float-icon i2 fa-solid fa-book-open"></i>
+                <i class="ebook-float-icon i3 fa-solid fa-bookmark"></i>
+
+                <div class="relative z-10">
+                    <!-- Badge -->
+                    <span class="ebook-badge">
+                        <i class="fa-solid fa-bolt text-yellow-300"></i> Promo Spesial
+                    </span>
+
+                    <!-- Judul -->
+                    <h2 class="mt-3 text-2xl sm:text-4xl font-black font-heading leading-tight drop-shadow-sm">
+                        OBRAL EBOOK!
+                    </h2>
+                    <p class="mt-1 text-sm sm:text-lg font-semibold text-emerald-50">
+                        Mulai <span class="ebook-price-shimmer text-xl sm:text-3xl">Rp 10.000</span> saja.
+                    </p>
+                    <p class="mt-2 max-w-md text-xs sm:text-sm text-emerald-50/90">
+                        Banyak ebook bermanfaat, harga bersahabat!
+                    </p>
+
+                    <!-- Pengantar diskon -->
+                    <p class="mt-4 text-xs sm:text-sm font-semibold text-emerald-50 flex items-center gap-1.5">
+                        <i class="fa-solid fa-tags text-yellow-300"></i>
+                        Semakin banyak beli, semakin besar diskonnya:
+                    </p>
+
+                    <!-- Kartu diskon -->
+                    <div class="mt-2 grid grid-cols-3 gap-2 sm:gap-3 max-w-lg">
+                        <div class="ebook-deal-card text-center">
+                            <div class="deal-label">Beli 1</div>
+                            <div class="deal-pct mt-1">Harga Normal</div>
+                        </div>
+                        <div class="ebook-deal-card text-center">
+                            <div class="deal-label">Beli 2</div>
+                            <div class="deal-pct mt-1">Diskon 10%</div>
+                        </div>
+                        <div class="ebook-deal-card text-center is-highlight">
+                            <div class="deal-label">Beli 3+</div>
+                            <div class="deal-pct mt-1">Diskon 15%</div>
+                        </div>
+                    </div>
+
+                    <!-- Info ebook gratis -->
+                    <div class="mt-4 inline-flex items-center gap-2 rounded-full bg-white/15 border border-white/25 px-3 py-1.5 text-[11px] sm:text-xs font-semibold text-emerald-50">
+                        <i class="fa-solid fa-gift text-yellow-300"></i>
+                        Tersedia juga <span class="text-white font-extrabold">ebook gratis</span>
+                    </div>
+
+                    <!-- Catatan kecil -->
+                    <p class="mt-3 text-[10px] sm:text-[11px] text-emerald-50/80 italic flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-info text-emerald-50/70"></i>
+                        *Diskon berlaku untuk ebook berbayar.
+                    </p>
+                </div>
             </div>
         </div>
 
@@ -472,8 +686,11 @@
             </div>
             <div id="cartItemsContainer" class="flex-grow p-4 overflow-y-auto space-y-3"></div>
             <div class="p-4 border-t border-slate-200 bg-slate-50 space-y-3">
-                <div class="flex items-center justify-between text-sm">
-                    <span class="text-slate-500 font-medium">Total Estimasi:</span>
+                <!-- Ringkasan belanja -->
+                <div id="cartSummary" class="space-y-1.5"></div>
+
+                <div class="flex items-center justify-between text-sm pt-2 border-t border-slate-200">
+                    <span class="text-slate-500 font-medium">Total pembayaran:</span>
                     <span id="cartTotalPrice" class="text-xl font-extrabold text-slate-900">Rp 0</span>
                 </div>
                 <button onclick="checkoutCartWA()" class="w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl shadow-lg flex items-center justify-center gap-2 transition text-sm">
@@ -614,6 +831,11 @@
             document.querySelectorAll('.cat-pill[data-cat]').forEach(btn => {
                 btn.classList.toggle('active', btn.dataset.cat === cat);
             });
+
+            // Tampilkan banner hanya saat kategori Ebook aktif
+            const banner = document.getElementById('ebookBanner');
+            if (banner) banner.classList.toggle('hidden', cat !== 'Ebook');
+
             const titleEl = document.getElementById('catalogTitle');
             const subEl = document.getElementById('catalogSubtitle');
             const map = {
@@ -919,9 +1141,38 @@
             if (drawer.classList.contains('hidden')) { renderCartItems(); drawer.classList.remove('hidden'); }
             else drawer.classList.add('hidden');
         }
+
+        // ============================================================
+        // HITUNG DISKON EBOOK BERBAYAR
+        // ============================================================
+        function hitungDiskonEbook(cartItems) {
+            // 1. Filter hanya ebook berbayar (category Ebook & price > 0)
+            const ebookBerbayar = cartItems.filter(item =>
+                item.category === 'Ebook' && typeof item.price === 'number' && item.price > 0
+            );
+
+            // 2. Total qty ebook berbayar
+            const jumlahEbook = ebookBerbayar.reduce((acc, item) => acc + item.qty, 0);
+
+            // 3. Subtotal ebook berbayar
+            const subtotalEbook = ebookBerbayar.reduce((acc, item) => acc + (item.price * item.qty), 0);
+
+            // 4. Persentase diskon
+            let persen = 0;
+            if (jumlahEbook >= 3) persen = 15;
+            else if (jumlahEbook === 2) persen = 10;
+
+            // 5. Nominal diskon
+            const nominal = Math.round(subtotalEbook * persen / 100);
+
+            return { jumlahEbook, subtotalEbook, persen, nominal };
+        }
+
         function renderCartItems() {
             const container = document.getElementById('cartItemsContainer');
             const totalEl = document.getElementById('cartTotalPrice');
+            const summaryEl = document.getElementById('cartSummary');
+
             if (cart.length === 0) {
                 container.innerHTML = `
                     <div class="text-center py-12 text-slate-400">
@@ -930,13 +1181,15 @@
                         <p class="text-xs text-slate-400 mt-1">Pilih produk dan klik 'Tambah ke Pesanan'</p>
                     </div>
                 `;
+                if (summaryEl) summaryEl.innerHTML = '';
                 totalEl.textContent = 'Rp 0';
                 return;
             }
-            let grandTotal = 0;
+
+            let subtotal = 0;
             container.innerHTML = cart.map(item => {
                 const itemTotal = item.price * item.qty;
-                grandTotal += itemTotal;
+                subtotal += itemTotal;
                 return `
                     <div class="flex items-center justify-between p-3 bg-slate-50 border border-slate-200 rounded-xl">
                         <div class="flex-grow pr-2 min-w-0">
@@ -955,7 +1208,33 @@
                     </div>
                 `;
             }).join('');
-            totalEl.textContent = formatRupiah(grandTotal);
+
+            const diskon = hitungDiskonEbook(cart);
+            const totalBayar = subtotal - diskon.nominal;
+
+            if (summaryEl) {
+                summaryEl.innerHTML = `
+                    <div class="flex items-center justify-between text-xs">
+                        <span class="text-slate-500">Subtotal belanja</span>
+                        <span class="font-semibold text-slate-700">${formatRupiah(subtotal)}</span>
+                    </div>
+                    ${diskon.persen > 0 ? `
+                        <div class="flex items-center justify-between text-xs text-emerald-600 font-semibold">
+                            <span>Diskon ebook (${diskon.persen}%)</span>
+                            <span>-${formatRupiah(diskon.nominal)}</span>
+                        </div>
+                        <div class="text-[10px] text-slate-400 text-right -mt-1">
+                            ${diskon.jumlahEbook} ebook berbayar
+                        </div>
+                    ` : `
+                        <div class="text-[10px] text-slate-400 leading-relaxed">
+                            Diskon ebook: beli 2 dapat 10%, beli 3+ dapat 15% (khusus ebook berbayar).
+                        </div>
+                    `}
+                `;
+            }
+
+            totalEl.textContent = formatRupiah(totalBayar);
         }
         function changeCartQty(id, delta) {
             const item = cart.find(i => i.id === id);
@@ -992,14 +1271,25 @@
         }
         function checkoutCartWA() {
             if (cart.length === 0) { alert('Keranjang Anda masih kosong!'); return; }
+
             let listText = '';
-            let grandTotal = 0;
+            let subtotal = 0;
             cart.forEach((item, index) => {
                 const sub = item.price * item.qty;
-                grandTotal += sub;
+                subtotal += sub;
                 listText += `${index + 1}. *${item.title}* (${item.qty}x) = ${formatRupiah(sub)}\n`;
             });
-            const text = `Halo Admin *Dongetik Digital*,\n\nSaya ingin memesan produk berikut:\n\n${listText}\n💵 *Total Estimasi:* ${formatRupiah(grandTotal)}\n\nMohon dibantu konfirmasi pesanan ini. Terima kasih!`;
+
+            const diskon = hitungDiskonEbook(cart);
+            const totalBayar = subtotal - diskon.nominal;
+
+            let diskonText = '';
+            if (diskon.persen > 0) {
+                diskonText = `\n📦 *Subtotal:* ${formatRupiah(subtotal)}\n` +
+                             `🏷️ *Diskon ebook (${diskon.persen}%):* -${formatRupiah(diskon.nominal)}\n`;
+            }
+
+            const text = `Halo Admin *Dongetik Digital*,\n\nSaya ingin memesan produk berikut:\n\n${listText}${diskonText}\n💵 *Total Pembayaran:* ${formatRupiah(totalBayar)}\n\nMohon dibantu konfirmasi pesanan ini. Terima kasih!`;
             window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
         }
 
