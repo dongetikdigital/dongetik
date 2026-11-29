@@ -299,7 +299,39 @@ window.PRODUCTS = [
     // ============================================================
     // KATEGORI: EBOOK (emerald)
     // ============================================================
+{
+    id: 'ebook-kamu-nggak-malas-baca',
+    title: 'Ebook: Kamu Nggak Malas Baca, Otakmu Cuma Lagi Kelelahan',
+    subtitle: 'Cara Sederhana untuk Mulai Menikmati Membaca dan Membangun Kebiasaan Tanpa Paksaan',
+    category: 'Ebook',
+    categoryLabel: 'Ebook',
+    tags: ['Pengembangan Diri', 'Kebiasaan', 'Literasi', 'Psikologi'],
+    price: 0,
+    normalPrice: 0,
+    status: 'Ebook Digital Gratis',
+    featured: true,
+    galeri: ['images/sampulbaca.png'],
+    icon: 'fa-solid fa-book-open-reader',
+    iconBg: 'bg-emerald-100 text-emerald-600',
+    badgeBg: 'bg-emerald-50 text-emerald-700 border-emerald-200',
 
+    shortDesc: 'Bukan karena malas, otakmu cuma lelah. Panduan hangat dan tak menghakimi untuk kembali menikmati membaca lewat langkah-langkah kecil: 5 halaman, buku di tempat strategis, izin berhenti (DNF), dan tantangan 7 hari.',
+
+    longDesc: 'Banyak orang ingin membaca, tetapi selalu gagal memulai. Bukan karena tidak suka, melainkan karena era informasi cepat membuat otak terbiasa menerima potongan pendek, sementara buku menuntut perhatian lebih lama. Ebook ini hadir bukan untuk menuntut Anda menjadi pembaca rajin, melainkan membantu Anda kembali menikmati membaca. Ditulis dengan pendekatan psikologi kebiasaan dan literasi digital, ebook ini memandu Anda mengenali minat bacaan lewat kuis 1 menit, menerapkan 4 Jurus Membangun Kebiasaan Membaca (Aturan 5 Halaman, Buku di Tempat Strategis, Izin Resmi untuk Berhenti/DNF, Baca Sambil Mencatat), memanfaatkan perpustakaan digital seperti iPusnas, memilih buku pertama sesuai tingkat kenyamanan dan profil minat (Penjelajah Cerita, Pencari Solusi, Pengamat Kehidupan), hingga menjalani Tantangan 7 Hari dengan kartu catatan reflektif. Dilengkapi rekomendasi 7 buku dari berbagai tingkat (Filosofi Kopi, Ubur-Ubur Lembur, Keajaiban Toko Kelontong Namiya, Atomic Habits, Filosofi Teras, Senyum Karyamin, Catatan Seorang Demonstran). Bahasa hangat, tanpa jargon, dirancang nyaman dibaca di HP maupun dicetak A5.',
+
+    features: [
+        '4 Jurus Membangun Kebiasaan Membaca tanpa mengandalkan "niat kuat"',
+        'Panduan memanfaatkan waktu layar menjadi waktu membaca',
+        'Cara memilih buku pertama berdasarkan tiga tingkat kenyamanan',
+        'Rekomendasi 7 buku dari berbagai tingkat dan profil minat, lengkap dengan alasan pemilihan',
+        'Lima langkah sederhana memilih buku pertama, termasuk membaca sinopsis dan mencoba beberapa halaman',
+        'Alternatif membaca tanpa membeli buku: perpustakaan umum, perpustakaan digital, bertukar buku, bacaan digital legal',
+        'Tantangan 7 Hari dengan misi harian dan "Kartu Catatan Kecil Perjalanan Membacamu" untuk refleksi',
+        'Bahasa hangat, tak menghakimi, dan mudah dipahami—cocok untuk siapa saja yang ingin menikmati "membaca"',
+        'Ebook digital gratis, dirancang nyaman dibaca di HP maupun dicetak'
+    ]
+},
+   
    {
     id: 'ebook-adab-ditularkan',
     title: 'Ebook: Adab Bukan Sekadar Diajarkan, Ia Ditularkan',
