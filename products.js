@@ -658,6 +658,42 @@ window.PRODUCTS = [
     ]
 },
 
+   
+{
+    id: 'ebook-jangan-asal-klik',
+    title: 'Ebook: JANGAN ASAL KLIK!',
+    subtitle: 'Panduan Sederhana Mengenali dan Menghindari Penipuan Digital',
+    category: 'Ebook',
+    categoryLabel: 'Ebook',
+    tags: ['Keamanan Digital', 'Penipuan Online', 'Literasi Digital', 'Perlindungan Data Pribadi'],
+    price: 0,
+    normalPrice: 95000,
+    status: 'Ebook Digital Gratis',
+    featured: true,
+    galeri: ['images/katalogjanganklik.png'],
+    icon: 'fa-solid fa-book-open-reader',
+    iconBg: 'bg-emerald-100 text-emerald-600',
+    badgeBg: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+
+    shortDesc: 'Jangan mudah percaya dan terburu-buru bertindak di dunia digital. Kenali berbagai modus penipuan online, lindungi akun dan data pribadi, serta pelajari langkah yang perlu dilakukan jika terlanjur menjadi korban.',
+
+    longDesc: 'Pesan mencurigakan, tautan palsu, hadiah yang menggiurkan, lowongan kerja dengan iming-iming penghasilan, hingga orang yang mengaku sebagai keluarga atau petugas resmi. Penipuan digital hadir dalam berbagai bentuk dan dapat menyasar siapa saja. Ebook ini disusun sebagai panduan praktis untuk membantu masyarakat mengenali modus penipuan yang sering terjadi, memahami cara pelaku membangun kepercayaan dan memanipulasi korban, serta melindungi akun dan data pribadi. Pembahasan dilengkapi langkah-langkah yang dapat dilakukan jika terlanjur mengeklik tautan, memasang aplikasi mencurigakan, memberikan kode OTP, kehilangan akses akun, atau mentransfer uang kepada pelaku. Dilengkapi contoh pesan penipuan, panduan awal menghadapi insiden, kanal resmi untuk memeriksa dan melaporkan penipuan, serta kartu pengingat BERHENTI – PERIKSA – PASTIKAN. Disajikan dengan bahasa ringan dan mudah dipahami agar siapa saja dapat menggunakan teknologi dengan lebih aman dan bijak.',
+
+    features: [
+        'Mengenali berbagai modus penipuan melalui pesan, telepon, belanja online, lowongan kerja, investasi, dan media sosial',
+        'Memahami cara pelaku membangun kepercayaan, memainkan emosi, dan mendorong korban bertindak terburu-buru',
+        'Panduan melindungi akun, kata sandi, WhatsApp, media sosial, dan data pribadi',
+        'Mengenali risiko tautan palsu, kode QR, aplikasi mencurigakan, dan permintaan berbagi layar',
+        'Langkah awal yang perlu dilakukan jika terlanjur mengeklik tautan, memasang aplikasi, memberikan OTP, atau mentransfer uang',
+        'Panduan menghadapi pengambilalihan akun dan pemerasan digital',
+        'Informasi kanal resmi untuk memeriksa dan melaporkan penipuan digital',
+        'Lampiran praktis berupa checklist, contoh pesan mencurigakan, dan kartu pengingat BERHENTI – PERIKSA – PASTIKAN',
+        'Bahasa ringan, praktis, dan mudah dipahami oleh masyarakat umum',
+        'Ebook digital gratis, dirancang nyaman dibaca di HP maupun dicetak'
+    ]
+},
+
+
     // ============================================================
     // KATEGORI: JASA (ungu)
     // ============================================================
